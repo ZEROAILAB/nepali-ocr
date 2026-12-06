@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "replace-with-dataset-id",
+  "title": "Replace with dataset title",
+  "description": "Describe the source documents, collection and intended use.",
+  "language": "Nepali",
+  "script": "Devanagari",
+  "publisher": "Name of dataset publisher",
+  "source_url": "https://example.org/source",
+  "license": {
+    "name": "Replace with the publisher's exact licence",
+    "status": "not-stated",
+    "url": null,
+    "redistribution_allowed": false
+  },
+  "samples": []
+}

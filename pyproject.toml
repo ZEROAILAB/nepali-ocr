@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepali-ocr"
+version = "0.1.0"
+description = "Dataset validation and evaluation utilities for Nepali OCR"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "ZERO AI Lab" }]
+license = { file = "LICENSE" }
+keywords = ["nepali", "ocr", "dataset", "devanagari", "cer"]
+
+[project.scripts]
+nepali-ocr = "nepali_ocr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
