@@ -115,6 +115,8 @@ Dataset rights and privacy metadata must be documented before a sample is releas
 
 ## Important limitations
 
+See the [OCR evaluation protocol](docs/evaluation-protocol.md) for metric interpretation, dataset split controls, and rights boundaries.
+
 - This project does not recognize text from images.
 - File validation checks paths, extensions, existence and duplicate content; it does not decode or visually inspect images.
 - Metadata validation does not establish that copyright claims or consent records are legally sufficient.
